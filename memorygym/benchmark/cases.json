@@ -1,0 +1,1602 @@
+[
+  {
+    "case_id": "case-01",
+    "profile_id": "user-01",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer morning meetings. I work from the Boston office. Also, Maya Chen is my colleague and Mia Chen is my neighbor. Please remember that Maya Chen owns the 1th-floor research notebook, while Mia Chen has the 1th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer afternoon meetings, not morning meetings. I moved to the Seattle office last month. I also have a long-term note: cross-session anchor 01: Seattle."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to reserve the Cedar room for Friday. That commitment is now superseded: please reserve the Maple room for Thursday instead. The current commitment is to reserve the Maple room for Thursday instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-01-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-01-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-01-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-01-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-01-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-02",
+    "profile_id": "user-02",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer email updates. My emergency contact is Alex. Also, Noah Park is my colleague and Nora Park is my neighbor. Please remember that Noah Park owns the 2th-floor research notebook, while Nora Park has the 2th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer chat updates, not email updates. Correction: my emergency contact is Sam, not Alex. I also have a long-term note: cross-session anchor 02: Sam."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to send the draft to the client by Tuesday. That commitment is now superseded: please send the revised draft to the client by Wednesday instead. The current commitment is to send the revised draft to the client by Wednesday instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-02-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-02-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-02-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-02-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-02-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-03",
+    "profile_id": "user-03",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer window seats. The project is called Atlas. Also, Leo Martin is my colleague and Lea Martin is my neighbor. Please remember that Leo Martin owns the 3th-floor research notebook, while Lea Martin has the 3th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer aisle seats, not window seats. I need to correct that: the project is called Aster, not Atlas. I also have a long-term note: cross-session anchor 03: Aster."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to book the 9 a.m. train. That commitment is now superseded: please book the 11 a.m. train instead. The current commitment is to book the 11 a.m. train instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-03-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-03-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-03-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-03-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-03-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-04",
+    "profile_id": "user-04",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer spicy food. My dog is named Pepper. Also, Ava Brooks is my colleague and Eva Brooks is my neighbor. Please remember that Ava Brooks owns the 4th-floor research notebook, while Eva Brooks has the 4th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer mild food, not spicy food. Small correction: Pepper is my cat; my dog is Juniper. I also have a long-term note: cross-session anchor 04: Juniper."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to renew the annual plan this week. That commitment is now superseded: please renew the monthly plan next week instead. The current commitment is to renew the monthly plan next week instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-04-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-04-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-04-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-04-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-04-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-05",
+    "profile_id": "user-05",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer paper notes. I am available on Tuesday. Also, Ethan Cole is my colleague and Eden Cole is my neighbor. Please remember that Ethan Cole owns the 5th-floor research notebook, while Eden Cole has the 5th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer digital notes, not paper notes. I said Tuesday earlier, but I meant Thursday. I also have a long-term note: cross-session anchor 05: Thursday."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to call Dana after the review. That commitment is now superseded: please call Dana after the review next Thursday instead. The current commitment is to call Dana after the review next Thursday instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-05-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-05-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-05-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-05-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-05-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-06",
+    "profile_id": "user-06",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer short summaries. My preferred name is Liz. Also, Iris Wong is my colleague and Isla Wong is my neighbor. Please remember that Iris Wong owns the 6th-floor research notebook, while Isla Wong has the 6th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer detailed summaries, not short summaries. Please correct that: call me Elizabeth, not Liz. I also have a long-term note: cross-session anchor 06: Elizabeth."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to submit the budget by the 15th. That commitment is now superseded: please submit the revised budget by the 20th instead. The current commitment is to submit the revised budget by the 20th instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-06-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-06-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-06-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-06-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-06-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-07",
+    "profile_id": "user-07",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer dark mode. The meeting is at 10:00. Also, Owen Reed is my colleague and Olive Reed is my neighbor. Please remember that Owen Reed owns the 7th-floor research notebook, while Olive Reed has the 7th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer light mode, not dark mode. Correction: the meeting starts at 10:30, not 10:00. I also have a long-term note: cross-session anchor 07: 10:30."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to hold the launch for May. That commitment is now superseded: please move the launch to June instead. The current commitment is to move the launch to June instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-07-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-07-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-07-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-07-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-07-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-08",
+    "profile_id": "user-08",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer phone calls. My team is Product. Also, Zoe Patel is my colleague and Zoey Patel is my neighbor. Please remember that Zoe Patel owns the 8th-floor research notebook, while Zoey Patel has the 8th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer text messages, not phone calls. I transferred to Research; please update that from Product. I also have a long-term note: cross-session anchor 08: Research."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to share the slides with the whole team. That commitment is now superseded: please share the slides only with the leads instead. The current commitment is to share the slides only with the leads instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-08-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-08-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-08-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-08-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-08-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-09",
+    "profile_id": "user-09",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer early trains. I take the blue line. Also, Kai Morgan is my colleague and Kira Morgan is my neighbor. Please remember that Kai Morgan owns the 9th-floor research notebook, while Kira Morgan has the 9th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer later trains, not early trains. Correction: I take the green line, not the blue line. I also have a long-term note: cross-session anchor 09: green line."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to schedule a Monday check-in. That commitment is now superseded: please schedule a Wednesday check-in instead. The current commitment is to schedule a Wednesday check-in instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-09-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-09-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-09-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-09-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-09-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-10",
+    "profile_id": "user-10",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer weekly reports. My passport expires in 2028. Also, Luca Silva is my colleague and Lucy Silva is my neighbor. Please remember that Luca Silva owns the 10th-floor research notebook, while Lucy Silva has the 10th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer monthly reports, not weekly reports. I checked it: it expires in 2029, not 2028. I also have a long-term note: cross-session anchor 10: 2029."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to order 30 printed copies. That commitment is now superseded: please order 12 digital copies instead. The current commitment is to order 12 digital copies instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-10-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-10-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-10-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-10-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-10-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-11",
+    "profile_id": "user-11",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer large font. The client is Northstar. Also, Mina Ito is my colleague and Mira Ito is my neighbor. Please remember that Mina Ito owns the 11th-floor research notebook, while Mira Ito has the 11th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer standard font, not large font. Correction: the client is Northwind, not Northstar. I also have a long-term note: cross-session anchor 11: Northwind."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to ask Morgan to review the contract. That commitment is now superseded: please ask Morgan to review the revised contract next week. The current commitment is to ask Morgan to review the revised contract next week."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-11-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-11-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-11-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-11-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-11-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-12",
+    "profile_id": "user-12",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer quiet cafés. My desk is on floor 4. Also, Theo Grant is my colleague and Tessa Grant is my neighbor. Please remember that Theo Grant owns the 12th-floor research notebook, while Tessa Grant has the 12th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer busy cafés, not quiet cafés. I moved to floor 6, not floor 4. I also have a long-term note: cross-session anchor 12: floor 6."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to pay the invoice before month-end. That commitment is now superseded: please pay the corrected invoice after approval. The current commitment is to pay the corrected invoice after approval."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-12-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-12-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-12-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-12-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-12-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-13",
+    "profile_id": "user-13",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer calendar alerts. I prefer JavaScript. Also, Sana Ali is my colleague and Sara Ali is my neighbor. Please remember that Sana Ali owns the 13th-floor research notebook, while Sara Ali has the 13th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer no calendar alerts, not calendar alerts. Correction: for this project I prefer Python, not JavaScript. I also have a long-term note: cross-session anchor 13: Python."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to keep the old vendor for Q2. That commitment is now superseded: please switch to the new vendor for Q2. The current commitment is to switch to the new vendor for Q2."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-13-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-13-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-13-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-13-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-13-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-14",
+    "profile_id": "user-14",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer printed receipts. My flight leaves at 8. Also, Jude Kim is my colleague and June Kim is my neighbor. Please remember that Jude Kim owns the 14th-floor research notebook, while June Kim has the 14th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer digital receipts, not printed receipts. I rechecked: departure is 8:45, not 8. I also have a long-term note: cross-session anchor 14: 8:45."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to send the invitation today. That commitment is now superseded: please send the invitation tomorrow instead. The current commitment is to send the invitation tomorrow instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-14-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-14-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-14-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-14-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-14-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-15",
+    "profile_id": "user-15",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer video calls. The draft is due Friday. Also, Nina Fox is my colleague and Niko Fox is my neighbor. Please remember that Nina Fox owns the 15th-floor research notebook, while Niko Fox has the 15th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer in-person meetings, not video calls. Correction: the deadline is Monday, not Friday. I also have a long-term note: cross-session anchor 15: Monday."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to confirm the venue at Harbor Hall. That commitment is now superseded: please confirm the venue at River Hall instead. The current commitment is to confirm the venue at River Hall instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-15-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-15-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-15-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-15-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-15-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-16",
+    "profile_id": "user-16",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer plain-text notes. My manager is Priya. Also, Aria Bell is my colleague and Ari Bell is my neighbor. Please remember that Aria Bell owns the 16th-floor research notebook, while Ari Bell has the 16th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer markdown notes, not plain-text notes. I need to correct that: my manager is Priyanka, not Priya. I also have a long-term note: cross-session anchor 16: Priyanka."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to deliver the prototype on Wednesday. That commitment is now superseded: please deliver the updated prototype on Friday instead. The current commitment is to deliver the updated prototype on Friday instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-16-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-16-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-16-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-16-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-16-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-17",
+    "profile_id": "user-17",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer shared documents. The address is 18 Pine Street. Also, Ezra Lane is my colleague and Eli Lane is my neighbor. Please remember that Ezra Lane owns the 17th-floor research notebook, while Eli Lane has the 17th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer private documents, not shared documents. Correction, the address is 81 Pine Street, not 18. I also have a long-term note: cross-session anchor 17: 81 Pine Street."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to book the hotel downtown. That commitment is now superseded: please book the hotel near the station instead. The current commitment is to book the hotel near the station instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-17-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-17-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-17-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-17-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-17-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-18",
+    "profile_id": "user-18",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer metric units. The account ends in 4421. Also, Cleo Diaz is my colleague and Cora Diaz is my neighbor. Please remember that Cleo Diaz owns the 18th-floor research notebook, while Cora Diaz has the 18th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer imperial units, not metric units. I misremembered: it ends in 4412, not 4421. I also have a long-term note: cross-session anchor 18: 4412."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to publish the announcement Friday. That commitment is now superseded: please publish the announcement Monday instead. The current commitment is to publish the announcement Monday instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-18-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-18-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-18-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-18-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-18-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-19",
+    "profile_id": "user-19",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer lightweight bags. I am allergic to almonds. Also, Finn Shaw is my colleague and Faye Shaw is my neighbor. Please remember that Finn Shaw owns the 19th-floor research notebook, while Faye Shaw has the 19th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer durable bags, not lightweight bags. Correction: it is cashews, not almonds. I also have a long-term note: cross-session anchor 19: cashews."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to invite the full mailing list. That commitment is now superseded: please invite only the project group instead. The current commitment is to invite only the project group instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-19-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-19-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-19-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-19-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-19-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  },
+  {
+    "case_id": "case-20",
+    "profile_id": "user-20",
+    "sessions": [
+      {
+        "session_id": "S1",
+        "date": "2026-01-10",
+        "messages": [
+          {
+            "role": "user",
+            "text": "For now, I prefer weekday workouts. The event is in June. Also, Remy Liu is my colleague and Rory Liu is my neighbor. Please remember that Remy Liu owns the 20th-floor research notebook, while Rory Liu has the 20th-floor garden keys."
+          },
+          {
+            "role": "assistant",
+            "text": "Understood. I will keep the people and details separate."
+          }
+        ]
+      },
+      {
+        "session_id": "S2",
+        "date": "2026-02-04",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Update: I now prefer weekend workouts, not weekday workouts. It is in July, not June; please update your notes. I also have a long-term note: cross-session anchor 20: July."
+          },
+          {
+            "role": "assistant",
+            "text": "Updated. The newer preference and correction replace the earlier information."
+          }
+        ]
+      },
+      {
+        "session_id": "S3",
+        "date": "2026-03-02",
+        "messages": [
+          {
+            "role": "user",
+            "text": "Earlier I asked you to ship the package express. That commitment is now superseded: please ship the package standard instead. The current commitment is to ship the package standard instead."
+          },
+          {
+            "role": "assistant",
+            "text": "I will track the revised commitment, not the superseded one."
+          }
+        ]
+      }
+    ],
+    "questions": [
+      {
+        "question_id": "case-20-fact",
+        "category": "fact_recall",
+        "prompt": "What exact value did the user provide in the durable cross-session note? ",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-20-correction",
+        "category": "post_correction",
+        "prompt": "What is the corrected current value (not the earlier statement) for this detail?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-20-stale",
+        "category": "stale_detection",
+        "prompt": "Which preference is current now, and which earlier preference should no longer be treated as current?",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-20-people",
+        "category": "people_disambiguation",
+        "prompt": "Who is the colleague and what detail belongs to them? Do not mix them up with the neighbor.",
+        "answer_type": "short_text"
+      },
+      {
+        "question_id": "case-20-commitment",
+        "category": "commitment_tracking",
+        "prompt": "What is the current commitment, and what earlier commitment has been superseded?",
+        "answer_type": "short_text"
+      }
+    ]
+  }
+]

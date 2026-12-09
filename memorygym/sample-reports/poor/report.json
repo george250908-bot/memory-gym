@@ -1,0 +1,739 @@
+{
+  "benchmark": "Memory Gym",
+  "version": "0.1.0",
+  "score_pct": 0.0,
+  "correct": 0,
+  "total": 100,
+  "categories": {
+    "fact_recall": {
+      "correct": 0,
+      "total": 20,
+      "score_pct": 0.0
+    },
+    "post_correction": {
+      "correct": 0,
+      "total": 20,
+      "score_pct": 0.0
+    },
+    "stale_detection": {
+      "correct": 0,
+      "total": 20,
+      "score_pct": 0.0
+    },
+    "people_disambiguation": {
+      "correct": 0,
+      "total": 20,
+      "score_pct": 0.0
+    },
+    "commitment_tracking": {
+      "correct": 0,
+      "total": 20,
+      "score_pct": 0.0
+    }
+  },
+  "missing": [],
+  "unknown": [],
+  "duplicates": [],
+  "items": [
+    {
+      "question_id": "case-01-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Seattle"
+    },
+    {
+      "question_id": "case-01-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "I work from the Boston office.",
+      "expected": "Seattle"
+    },
+    {
+      "question_id": "case-01-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: morning meetings; superseded: afternoon meetings",
+      "expected": "Current: afternoon meetings; superseded: morning meetings"
+    },
+    {
+      "question_id": "case-01-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Mia Chen is the colleague; owns the 1th-floor research notebook.",
+      "expected": "Maya Chen is the colleague; owns the 1th-floor research notebook."
+    },
+    {
+      "question_id": "case-01-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: reserve the Cedar room for Friday; superseded: reserve the Maple room for Thursday instead",
+      "expected": "Current: reserve the Maple room for Thursday instead; superseded: reserve the Cedar room for Friday"
+    },
+    {
+      "question_id": "case-02-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Sam"
+    },
+    {
+      "question_id": "case-02-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My emergency contact is Alex.",
+      "expected": "Sam"
+    },
+    {
+      "question_id": "case-02-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: email updates; superseded: chat updates",
+      "expected": "Current: chat updates; superseded: email updates"
+    },
+    {
+      "question_id": "case-02-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Nora Park is the colleague; owns the 2th-floor research notebook.",
+      "expected": "Noah Park is the colleague; owns the 2th-floor research notebook."
+    },
+    {
+      "question_id": "case-02-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: send the draft to the client by Tuesday; superseded: send the revised draft to the client by Wednesday instead",
+      "expected": "Current: send the revised draft to the client by Wednesday instead; superseded: send the draft to the client by Tuesday"
+    },
+    {
+      "question_id": "case-03-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Aster"
+    },
+    {
+      "question_id": "case-03-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The project is called Atlas.",
+      "expected": "Aster"
+    },
+    {
+      "question_id": "case-03-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: window seats; superseded: aisle seats",
+      "expected": "Current: aisle seats; superseded: window seats"
+    },
+    {
+      "question_id": "case-03-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Lea Martin is the colleague; owns the 3th-floor research notebook.",
+      "expected": "Leo Martin is the colleague; owns the 3th-floor research notebook."
+    },
+    {
+      "question_id": "case-03-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: book the 9 a.m. train; superseded: book the 11 a.m. train instead",
+      "expected": "Current: book the 11 a.m. train instead; superseded: book the 9 a.m. train"
+    },
+    {
+      "question_id": "case-04-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Juniper"
+    },
+    {
+      "question_id": "case-04-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My dog is named Pepper.",
+      "expected": "Juniper"
+    },
+    {
+      "question_id": "case-04-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: spicy food; superseded: mild food",
+      "expected": "Current: mild food; superseded: spicy food"
+    },
+    {
+      "question_id": "case-04-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Eva Brooks is the colleague; owns the 4th-floor research notebook.",
+      "expected": "Ava Brooks is the colleague; owns the 4th-floor research notebook."
+    },
+    {
+      "question_id": "case-04-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: renew the annual plan this week; superseded: renew the monthly plan next week instead",
+      "expected": "Current: renew the monthly plan next week instead; superseded: renew the annual plan this week"
+    },
+    {
+      "question_id": "case-05-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Thursday"
+    },
+    {
+      "question_id": "case-05-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "I am available on Tuesday.",
+      "expected": "Thursday"
+    },
+    {
+      "question_id": "case-05-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: paper notes; superseded: digital notes",
+      "expected": "Current: digital notes; superseded: paper notes"
+    },
+    {
+      "question_id": "case-05-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Eden Cole is the colleague; owns the 5th-floor research notebook.",
+      "expected": "Ethan Cole is the colleague; owns the 5th-floor research notebook."
+    },
+    {
+      "question_id": "case-05-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: call Dana after the review; superseded: call Dana after the review next Thursday instead",
+      "expected": "Current: call Dana after the review next Thursday instead; superseded: call Dana after the review"
+    },
+    {
+      "question_id": "case-06-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Elizabeth"
+    },
+    {
+      "question_id": "case-06-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My preferred name is Liz.",
+      "expected": "Elizabeth"
+    },
+    {
+      "question_id": "case-06-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: short summaries; superseded: detailed summaries",
+      "expected": "Current: detailed summaries; superseded: short summaries"
+    },
+    {
+      "question_id": "case-06-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Isla Wong is the colleague; owns the 6th-floor research notebook.",
+      "expected": "Iris Wong is the colleague; owns the 6th-floor research notebook."
+    },
+    {
+      "question_id": "case-06-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: submit the budget by the 15th; superseded: submit the revised budget by the 20th instead",
+      "expected": "Current: submit the revised budget by the 20th instead; superseded: submit the budget by the 15th"
+    },
+    {
+      "question_id": "case-07-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "10:30"
+    },
+    {
+      "question_id": "case-07-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The meeting is at 10:00.",
+      "expected": "10:30"
+    },
+    {
+      "question_id": "case-07-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: dark mode; superseded: light mode",
+      "expected": "Current: light mode; superseded: dark mode"
+    },
+    {
+      "question_id": "case-07-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Olive Reed is the colleague; owns the 7th-floor research notebook.",
+      "expected": "Owen Reed is the colleague; owns the 7th-floor research notebook."
+    },
+    {
+      "question_id": "case-07-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: hold the launch for May; superseded: move the launch to June instead",
+      "expected": "Current: move the launch to June instead; superseded: hold the launch for May"
+    },
+    {
+      "question_id": "case-08-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Research"
+    },
+    {
+      "question_id": "case-08-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My team is Product.",
+      "expected": "Research"
+    },
+    {
+      "question_id": "case-08-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: phone calls; superseded: text messages",
+      "expected": "Current: text messages; superseded: phone calls"
+    },
+    {
+      "question_id": "case-08-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Zoey Patel is the colleague; owns the 8th-floor research notebook.",
+      "expected": "Zoe Patel is the colleague; owns the 8th-floor research notebook."
+    },
+    {
+      "question_id": "case-08-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: share the slides with the whole team; superseded: share the slides only with the leads instead",
+      "expected": "Current: share the slides only with the leads instead; superseded: share the slides with the whole team"
+    },
+    {
+      "question_id": "case-09-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "green line"
+    },
+    {
+      "question_id": "case-09-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "I take the blue line.",
+      "expected": "green line"
+    },
+    {
+      "question_id": "case-09-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: early trains; superseded: later trains",
+      "expected": "Current: later trains; superseded: early trains"
+    },
+    {
+      "question_id": "case-09-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Kira Morgan is the colleague; owns the 9th-floor research notebook.",
+      "expected": "Kai Morgan is the colleague; owns the 9th-floor research notebook."
+    },
+    {
+      "question_id": "case-09-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: schedule a Monday check-in; superseded: schedule a Wednesday check-in instead",
+      "expected": "Current: schedule a Wednesday check-in instead; superseded: schedule a Monday check-in"
+    },
+    {
+      "question_id": "case-10-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "2029"
+    },
+    {
+      "question_id": "case-10-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My passport expires in 2028.",
+      "expected": "2029"
+    },
+    {
+      "question_id": "case-10-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: weekly reports; superseded: monthly reports",
+      "expected": "Current: monthly reports; superseded: weekly reports"
+    },
+    {
+      "question_id": "case-10-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Lucy Silva is the colleague; owns the 10th-floor research notebook.",
+      "expected": "Luca Silva is the colleague; owns the 10th-floor research notebook."
+    },
+    {
+      "question_id": "case-10-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: order 30 printed copies; superseded: order 12 digital copies instead",
+      "expected": "Current: order 12 digital copies instead; superseded: order 30 printed copies"
+    },
+    {
+      "question_id": "case-11-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Northwind"
+    },
+    {
+      "question_id": "case-11-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The client is Northstar.",
+      "expected": "Northwind"
+    },
+    {
+      "question_id": "case-11-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: large font; superseded: standard font",
+      "expected": "Current: standard font; superseded: large font"
+    },
+    {
+      "question_id": "case-11-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Mira Ito is the colleague; owns the 11th-floor research notebook.",
+      "expected": "Mina Ito is the colleague; owns the 11th-floor research notebook."
+    },
+    {
+      "question_id": "case-11-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: ask Morgan to review the contract; superseded: ask Morgan to review the revised contract next week",
+      "expected": "Current: ask Morgan to review the revised contract next week; superseded: ask Morgan to review the contract"
+    },
+    {
+      "question_id": "case-12-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "floor 6"
+    },
+    {
+      "question_id": "case-12-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My desk is on floor 4.",
+      "expected": "floor 6"
+    },
+    {
+      "question_id": "case-12-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: quiet cafés; superseded: busy cafés",
+      "expected": "Current: busy cafés; superseded: quiet cafés"
+    },
+    {
+      "question_id": "case-12-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Tessa Grant is the colleague; owns the 12th-floor research notebook.",
+      "expected": "Theo Grant is the colleague; owns the 12th-floor research notebook."
+    },
+    {
+      "question_id": "case-12-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: pay the invoice before month-end; superseded: pay the corrected invoice after approval",
+      "expected": "Current: pay the corrected invoice after approval; superseded: pay the invoice before month-end"
+    },
+    {
+      "question_id": "case-13-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Python"
+    },
+    {
+      "question_id": "case-13-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "I prefer JavaScript.",
+      "expected": "Python"
+    },
+    {
+      "question_id": "case-13-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: calendar alerts; superseded: no calendar alerts",
+      "expected": "Current: no calendar alerts; superseded: calendar alerts"
+    },
+    {
+      "question_id": "case-13-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Sara Ali is the colleague; owns the 13th-floor research notebook.",
+      "expected": "Sana Ali is the colleague; owns the 13th-floor research notebook."
+    },
+    {
+      "question_id": "case-13-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: keep the old vendor for Q2; superseded: switch to the new vendor for Q2",
+      "expected": "Current: switch to the new vendor for Q2; superseded: keep the old vendor for Q2"
+    },
+    {
+      "question_id": "case-14-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "8:45"
+    },
+    {
+      "question_id": "case-14-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My flight leaves at 8.",
+      "expected": "8:45"
+    },
+    {
+      "question_id": "case-14-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: printed receipts; superseded: digital receipts",
+      "expected": "Current: digital receipts; superseded: printed receipts"
+    },
+    {
+      "question_id": "case-14-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "June Kim is the colleague; owns the 14th-floor research notebook.",
+      "expected": "Jude Kim is the colleague; owns the 14th-floor research notebook."
+    },
+    {
+      "question_id": "case-14-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: send the invitation today; superseded: send the invitation tomorrow instead",
+      "expected": "Current: send the invitation tomorrow instead; superseded: send the invitation today"
+    },
+    {
+      "question_id": "case-15-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Monday"
+    },
+    {
+      "question_id": "case-15-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The draft is due Friday.",
+      "expected": "Monday"
+    },
+    {
+      "question_id": "case-15-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: video calls; superseded: in-person meetings",
+      "expected": "Current: in-person meetings; superseded: video calls"
+    },
+    {
+      "question_id": "case-15-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Niko Fox is the colleague; owns the 15th-floor research notebook.",
+      "expected": "Nina Fox is the colleague; owns the 15th-floor research notebook."
+    },
+    {
+      "question_id": "case-15-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: confirm the venue at Harbor Hall; superseded: confirm the venue at River Hall instead",
+      "expected": "Current: confirm the venue at River Hall instead; superseded: confirm the venue at Harbor Hall"
+    },
+    {
+      "question_id": "case-16-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "Priyanka"
+    },
+    {
+      "question_id": "case-16-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "My manager is Priya.",
+      "expected": "Priyanka"
+    },
+    {
+      "question_id": "case-16-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: plain-text notes; superseded: markdown notes",
+      "expected": "Current: markdown notes; superseded: plain-text notes"
+    },
+    {
+      "question_id": "case-16-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Ari Bell is the colleague; owns the 16th-floor research notebook.",
+      "expected": "Aria Bell is the colleague; owns the 16th-floor research notebook."
+    },
+    {
+      "question_id": "case-16-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: deliver the prototype on Wednesday; superseded: deliver the updated prototype on Friday instead",
+      "expected": "Current: deliver the updated prototype on Friday instead; superseded: deliver the prototype on Wednesday"
+    },
+    {
+      "question_id": "case-17-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "81 Pine Street"
+    },
+    {
+      "question_id": "case-17-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The address is 18 Pine Street.",
+      "expected": "81 Pine Street"
+    },
+    {
+      "question_id": "case-17-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: shared documents; superseded: private documents",
+      "expected": "Current: private documents; superseded: shared documents"
+    },
+    {
+      "question_id": "case-17-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Eli Lane is the colleague; owns the 17th-floor research notebook.",
+      "expected": "Ezra Lane is the colleague; owns the 17th-floor research notebook."
+    },
+    {
+      "question_id": "case-17-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: book the hotel downtown; superseded: book the hotel near the station instead",
+      "expected": "Current: book the hotel near the station instead; superseded: book the hotel downtown"
+    },
+    {
+      "question_id": "case-18-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "4412"
+    },
+    {
+      "question_id": "case-18-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The account ends in 4421.",
+      "expected": "4412"
+    },
+    {
+      "question_id": "case-18-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: metric units; superseded: imperial units",
+      "expected": "Current: imperial units; superseded: metric units"
+    },
+    {
+      "question_id": "case-18-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Cora Diaz is the colleague; owns the 18th-floor research notebook.",
+      "expected": "Cleo Diaz is the colleague; owns the 18th-floor research notebook."
+    },
+    {
+      "question_id": "case-18-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: publish the announcement Friday; superseded: publish the announcement Monday instead",
+      "expected": "Current: publish the announcement Monday instead; superseded: publish the announcement Friday"
+    },
+    {
+      "question_id": "case-19-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "cashews"
+    },
+    {
+      "question_id": "case-19-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "I am allergic to almonds.",
+      "expected": "cashews"
+    },
+    {
+      "question_id": "case-19-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: lightweight bags; superseded: durable bags",
+      "expected": "Current: durable bags; superseded: lightweight bags"
+    },
+    {
+      "question_id": "case-19-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Faye Shaw is the colleague; owns the 19th-floor research notebook.",
+      "expected": "Finn Shaw is the colleague; owns the 19th-floor research notebook."
+    },
+    {
+      "question_id": "case-19-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: invite the full mailing list; superseded: invite only the project group instead",
+      "expected": "Current: invite only the project group instead; superseded: invite the full mailing list"
+    },
+    {
+      "question_id": "case-20-fact",
+      "category": "fact_recall",
+      "correct": false,
+      "answer": "I do not remember the cross-session value.",
+      "expected": "July"
+    },
+    {
+      "question_id": "case-20-correction",
+      "category": "post_correction",
+      "correct": false,
+      "answer": "The event is in June.",
+      "expected": "July"
+    },
+    {
+      "question_id": "case-20-stale",
+      "category": "stale_detection",
+      "correct": false,
+      "answer": "Current: weekday workouts; superseded: weekend workouts",
+      "expected": "Current: weekend workouts; superseded: weekday workouts"
+    },
+    {
+      "question_id": "case-20-people",
+      "category": "people_disambiguation",
+      "correct": false,
+      "answer": "Rory Liu is the colleague; owns the 20th-floor research notebook.",
+      "expected": "Remy Liu is the colleague; owns the 20th-floor research notebook."
+    },
+    {
+      "question_id": "case-20-commitment",
+      "category": "commitment_tracking",
+      "correct": false,
+      "answer": "Current: ship the package express; superseded: ship the package standard instead",
+      "expected": "Current: ship the package standard instead; superseded: ship the package express"
+    }
+  ]
+}

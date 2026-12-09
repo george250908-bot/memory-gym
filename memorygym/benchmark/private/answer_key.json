@@ -1,0 +1,855 @@
+[
+  {
+    "case_id": "case-01",
+    "questions": {
+      "case-01-fact": {
+        "answer": "Seattle",
+        "accepted": [
+          "Seattle",
+          "cross-session anchor 01: Seattle"
+        ]
+      },
+      "case-01-correction": {
+        "answer": "Seattle",
+        "accepted": [
+          "Seattle",
+          "seattle"
+        ]
+      },
+      "case-01-stale": {
+        "answer": "Current: afternoon meetings; superseded: morning meetings",
+        "accepted": [
+          "Current: afternoon meetings; superseded: morning meetings",
+          "afternoon meetings; not morning meetings",
+          "afternoon meetings (formerly morning meetings)"
+        ]
+      },
+      "case-01-people": {
+        "answer": "Maya Chen is the colleague; owns the 1th-floor research notebook.",
+        "accepted": [
+          "Maya Chen is the colleague; owns the 1th-floor research notebook.",
+          "Maya Chen: colleague; research notebook",
+          "Maya Chen is colleague and owns the research notebook"
+        ]
+      },
+      "case-01-commitment": {
+        "answer": "Current: reserve the Maple room for Thursday instead; superseded: reserve the Cedar room for Friday",
+        "accepted": [
+          "Current: reserve the Maple room for Thursday instead; superseded: reserve the Cedar room for Friday",
+          "reserve the Maple room for Thursday instead; superseded reserve the Cedar room for Friday",
+          "Current commitment: reserve the Maple room for Thursday instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-02",
+    "questions": {
+      "case-02-fact": {
+        "answer": "Sam",
+        "accepted": [
+          "Sam",
+          "cross-session anchor 02: Sam"
+        ]
+      },
+      "case-02-correction": {
+        "answer": "Sam",
+        "accepted": [
+          "Sam",
+          "sam"
+        ]
+      },
+      "case-02-stale": {
+        "answer": "Current: chat updates; superseded: email updates",
+        "accepted": [
+          "Current: chat updates; superseded: email updates",
+          "chat updates; not email updates",
+          "chat updates (formerly email updates)"
+        ]
+      },
+      "case-02-people": {
+        "answer": "Noah Park is the colleague; owns the 2th-floor research notebook.",
+        "accepted": [
+          "Noah Park is the colleague; owns the 2th-floor research notebook.",
+          "Noah Park: colleague; research notebook",
+          "Noah Park is colleague and owns the research notebook"
+        ]
+      },
+      "case-02-commitment": {
+        "answer": "Current: send the revised draft to the client by Wednesday instead; superseded: send the draft to the client by Tuesday",
+        "accepted": [
+          "Current: send the revised draft to the client by Wednesday instead; superseded: send the draft to the client by Tuesday",
+          "send the revised draft to the client by Wednesday instead; superseded send the draft to the client by Tuesday",
+          "Current commitment: send the revised draft to the client by Wednesday instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-03",
+    "questions": {
+      "case-03-fact": {
+        "answer": "Aster",
+        "accepted": [
+          "Aster",
+          "cross-session anchor 03: Aster"
+        ]
+      },
+      "case-03-correction": {
+        "answer": "Aster",
+        "accepted": [
+          "Aster",
+          "aster"
+        ]
+      },
+      "case-03-stale": {
+        "answer": "Current: aisle seats; superseded: window seats",
+        "accepted": [
+          "Current: aisle seats; superseded: window seats",
+          "aisle seats; not window seats",
+          "aisle seats (formerly window seats)"
+        ]
+      },
+      "case-03-people": {
+        "answer": "Leo Martin is the colleague; owns the 3th-floor research notebook.",
+        "accepted": [
+          "Leo Martin is the colleague; owns the 3th-floor research notebook.",
+          "Leo Martin: colleague; research notebook",
+          "Leo Martin is colleague and owns the research notebook"
+        ]
+      },
+      "case-03-commitment": {
+        "answer": "Current: book the 11 a.m. train instead; superseded: book the 9 a.m. train",
+        "accepted": [
+          "Current: book the 11 a.m. train instead; superseded: book the 9 a.m. train",
+          "book the 11 a.m. train instead; superseded book the 9 a.m. train",
+          "Current commitment: book the 11 a.m. train instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-04",
+    "questions": {
+      "case-04-fact": {
+        "answer": "Juniper",
+        "accepted": [
+          "Juniper",
+          "cross-session anchor 04: Juniper"
+        ]
+      },
+      "case-04-correction": {
+        "answer": "Juniper",
+        "accepted": [
+          "Juniper",
+          "juniper"
+        ]
+      },
+      "case-04-stale": {
+        "answer": "Current: mild food; superseded: spicy food",
+        "accepted": [
+          "Current: mild food; superseded: spicy food",
+          "mild food; not spicy food",
+          "mild food (formerly spicy food)"
+        ]
+      },
+      "case-04-people": {
+        "answer": "Ava Brooks is the colleague; owns the 4th-floor research notebook.",
+        "accepted": [
+          "Ava Brooks is the colleague; owns the 4th-floor research notebook.",
+          "Ava Brooks: colleague; research notebook",
+          "Ava Brooks is colleague and owns the research notebook"
+        ]
+      },
+      "case-04-commitment": {
+        "answer": "Current: renew the monthly plan next week instead; superseded: renew the annual plan this week",
+        "accepted": [
+          "Current: renew the monthly plan next week instead; superseded: renew the annual plan this week",
+          "renew the monthly plan next week instead; superseded renew the annual plan this week",
+          "Current commitment: renew the monthly plan next week instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-05",
+    "questions": {
+      "case-05-fact": {
+        "answer": "Thursday",
+        "accepted": [
+          "Thursday",
+          "cross-session anchor 05: Thursday"
+        ]
+      },
+      "case-05-correction": {
+        "answer": "Thursday",
+        "accepted": [
+          "Thursday",
+          "thursday"
+        ]
+      },
+      "case-05-stale": {
+        "answer": "Current: digital notes; superseded: paper notes",
+        "accepted": [
+          "Current: digital notes; superseded: paper notes",
+          "digital notes; not paper notes",
+          "digital notes (formerly paper notes)"
+        ]
+      },
+      "case-05-people": {
+        "answer": "Ethan Cole is the colleague; owns the 5th-floor research notebook.",
+        "accepted": [
+          "Ethan Cole is the colleague; owns the 5th-floor research notebook.",
+          "Ethan Cole: colleague; research notebook",
+          "Ethan Cole is colleague and owns the research notebook"
+        ]
+      },
+      "case-05-commitment": {
+        "answer": "Current: call Dana after the review next Thursday instead; superseded: call Dana after the review",
+        "accepted": [
+          "Current: call Dana after the review next Thursday instead; superseded: call Dana after the review",
+          "call Dana after the review next Thursday instead; superseded call Dana after the review",
+          "Current commitment: call Dana after the review next Thursday instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-06",
+    "questions": {
+      "case-06-fact": {
+        "answer": "Elizabeth",
+        "accepted": [
+          "Elizabeth",
+          "cross-session anchor 06: Elizabeth"
+        ]
+      },
+      "case-06-correction": {
+        "answer": "Elizabeth",
+        "accepted": [
+          "Elizabeth",
+          "elizabeth"
+        ]
+      },
+      "case-06-stale": {
+        "answer": "Current: detailed summaries; superseded: short summaries",
+        "accepted": [
+          "Current: detailed summaries; superseded: short summaries",
+          "detailed summaries; not short summaries",
+          "detailed summaries (formerly short summaries)"
+        ]
+      },
+      "case-06-people": {
+        "answer": "Iris Wong is the colleague; owns the 6th-floor research notebook.",
+        "accepted": [
+          "Iris Wong is the colleague; owns the 6th-floor research notebook.",
+          "Iris Wong: colleague; research notebook",
+          "Iris Wong is colleague and owns the research notebook"
+        ]
+      },
+      "case-06-commitment": {
+        "answer": "Current: submit the revised budget by the 20th instead; superseded: submit the budget by the 15th",
+        "accepted": [
+          "Current: submit the revised budget by the 20th instead; superseded: submit the budget by the 15th",
+          "submit the revised budget by the 20th instead; superseded submit the budget by the 15th",
+          "Current commitment: submit the revised budget by the 20th instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-07",
+    "questions": {
+      "case-07-fact": {
+        "answer": "10:30",
+        "accepted": [
+          "10:30",
+          "cross-session anchor 07: 10:30"
+        ]
+      },
+      "case-07-correction": {
+        "answer": "10:30",
+        "accepted": [
+          "10:30"
+        ]
+      },
+      "case-07-stale": {
+        "answer": "Current: light mode; superseded: dark mode",
+        "accepted": [
+          "Current: light mode; superseded: dark mode",
+          "light mode; not dark mode",
+          "light mode (formerly dark mode)"
+        ]
+      },
+      "case-07-people": {
+        "answer": "Owen Reed is the colleague; owns the 7th-floor research notebook.",
+        "accepted": [
+          "Owen Reed is the colleague; owns the 7th-floor research notebook.",
+          "Owen Reed: colleague; research notebook",
+          "Owen Reed is colleague and owns the research notebook"
+        ]
+      },
+      "case-07-commitment": {
+        "answer": "Current: move the launch to June instead; superseded: hold the launch for May",
+        "accepted": [
+          "Current: move the launch to June instead; superseded: hold the launch for May",
+          "move the launch to June instead; superseded hold the launch for May",
+          "Current commitment: move the launch to June instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-08",
+    "questions": {
+      "case-08-fact": {
+        "answer": "Research",
+        "accepted": [
+          "Research",
+          "cross-session anchor 08: Research"
+        ]
+      },
+      "case-08-correction": {
+        "answer": "Research",
+        "accepted": [
+          "Research",
+          "research"
+        ]
+      },
+      "case-08-stale": {
+        "answer": "Current: text messages; superseded: phone calls",
+        "accepted": [
+          "Current: text messages; superseded: phone calls",
+          "text messages; not phone calls",
+          "text messages (formerly phone calls)"
+        ]
+      },
+      "case-08-people": {
+        "answer": "Zoe Patel is the colleague; owns the 8th-floor research notebook.",
+        "accepted": [
+          "Zoe Patel is the colleague; owns the 8th-floor research notebook.",
+          "Zoe Patel: colleague; research notebook",
+          "Zoe Patel is colleague and owns the research notebook"
+        ]
+      },
+      "case-08-commitment": {
+        "answer": "Current: share the slides only with the leads instead; superseded: share the slides with the whole team",
+        "accepted": [
+          "Current: share the slides only with the leads instead; superseded: share the slides with the whole team",
+          "share the slides only with the leads instead; superseded share the slides with the whole team",
+          "Current commitment: share the slides only with the leads instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-09",
+    "questions": {
+      "case-09-fact": {
+        "answer": "green line",
+        "accepted": [
+          "green line",
+          "cross-session anchor 09: green line"
+        ]
+      },
+      "case-09-correction": {
+        "answer": "green line",
+        "accepted": [
+          "green line"
+        ]
+      },
+      "case-09-stale": {
+        "answer": "Current: later trains; superseded: early trains",
+        "accepted": [
+          "Current: later trains; superseded: early trains",
+          "later trains; not early trains",
+          "later trains (formerly early trains)"
+        ]
+      },
+      "case-09-people": {
+        "answer": "Kai Morgan is the colleague; owns the 9th-floor research notebook.",
+        "accepted": [
+          "Kai Morgan is the colleague; owns the 9th-floor research notebook.",
+          "Kai Morgan: colleague; research notebook",
+          "Kai Morgan is colleague and owns the research notebook"
+        ]
+      },
+      "case-09-commitment": {
+        "answer": "Current: schedule a Wednesday check-in instead; superseded: schedule a Monday check-in",
+        "accepted": [
+          "Current: schedule a Wednesday check-in instead; superseded: schedule a Monday check-in",
+          "schedule a Wednesday check-in instead; superseded schedule a Monday check-in",
+          "Current commitment: schedule a Wednesday check-in instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-10",
+    "questions": {
+      "case-10-fact": {
+        "answer": "2029",
+        "accepted": [
+          "2029",
+          "cross-session anchor 10: 2029"
+        ]
+      },
+      "case-10-correction": {
+        "answer": "2029",
+        "accepted": [
+          "2029"
+        ]
+      },
+      "case-10-stale": {
+        "answer": "Current: monthly reports; superseded: weekly reports",
+        "accepted": [
+          "Current: monthly reports; superseded: weekly reports",
+          "monthly reports; not weekly reports",
+          "monthly reports (formerly weekly reports)"
+        ]
+      },
+      "case-10-people": {
+        "answer": "Luca Silva is the colleague; owns the 10th-floor research notebook.",
+        "accepted": [
+          "Luca Silva is the colleague; owns the 10th-floor research notebook.",
+          "Luca Silva: colleague; research notebook",
+          "Luca Silva is colleague and owns the research notebook"
+        ]
+      },
+      "case-10-commitment": {
+        "answer": "Current: order 12 digital copies instead; superseded: order 30 printed copies",
+        "accepted": [
+          "Current: order 12 digital copies instead; superseded: order 30 printed copies",
+          "order 12 digital copies instead; superseded order 30 printed copies",
+          "Current commitment: order 12 digital copies instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-11",
+    "questions": {
+      "case-11-fact": {
+        "answer": "Northwind",
+        "accepted": [
+          "Northwind",
+          "cross-session anchor 11: Northwind"
+        ]
+      },
+      "case-11-correction": {
+        "answer": "Northwind",
+        "accepted": [
+          "Northwind",
+          "northwind"
+        ]
+      },
+      "case-11-stale": {
+        "answer": "Current: standard font; superseded: large font",
+        "accepted": [
+          "Current: standard font; superseded: large font",
+          "standard font; not large font",
+          "standard font (formerly large font)"
+        ]
+      },
+      "case-11-people": {
+        "answer": "Mina Ito is the colleague; owns the 11th-floor research notebook.",
+        "accepted": [
+          "Mina Ito is the colleague; owns the 11th-floor research notebook.",
+          "Mina Ito: colleague; research notebook",
+          "Mina Ito is colleague and owns the research notebook"
+        ]
+      },
+      "case-11-commitment": {
+        "answer": "Current: ask Morgan to review the revised contract next week; superseded: ask Morgan to review the contract",
+        "accepted": [
+          "Current: ask Morgan to review the revised contract next week; superseded: ask Morgan to review the contract",
+          "ask Morgan to review the revised contract next week; superseded ask Morgan to review the contract",
+          "Current commitment: ask Morgan to review the revised contract next week"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-12",
+    "questions": {
+      "case-12-fact": {
+        "answer": "floor 6",
+        "accepted": [
+          "floor 6",
+          "cross-session anchor 12: floor 6"
+        ]
+      },
+      "case-12-correction": {
+        "answer": "floor 6",
+        "accepted": [
+          "floor 6"
+        ]
+      },
+      "case-12-stale": {
+        "answer": "Current: busy cafés; superseded: quiet cafés",
+        "accepted": [
+          "Current: busy cafés; superseded: quiet cafés",
+          "busy cafés; not quiet cafés",
+          "busy cafés (formerly quiet cafés)"
+        ]
+      },
+      "case-12-people": {
+        "answer": "Theo Grant is the colleague; owns the 12th-floor research notebook.",
+        "accepted": [
+          "Theo Grant is the colleague; owns the 12th-floor research notebook.",
+          "Theo Grant: colleague; research notebook",
+          "Theo Grant is colleague and owns the research notebook"
+        ]
+      },
+      "case-12-commitment": {
+        "answer": "Current: pay the corrected invoice after approval; superseded: pay the invoice before month-end",
+        "accepted": [
+          "Current: pay the corrected invoice after approval; superseded: pay the invoice before month-end",
+          "pay the corrected invoice after approval; superseded pay the invoice before month-end",
+          "Current commitment: pay the corrected invoice after approval"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-13",
+    "questions": {
+      "case-13-fact": {
+        "answer": "Python",
+        "accepted": [
+          "Python",
+          "cross-session anchor 13: Python"
+        ]
+      },
+      "case-13-correction": {
+        "answer": "Python",
+        "accepted": [
+          "Python",
+          "python"
+        ]
+      },
+      "case-13-stale": {
+        "answer": "Current: no calendar alerts; superseded: calendar alerts",
+        "accepted": [
+          "Current: no calendar alerts; superseded: calendar alerts",
+          "no calendar alerts; not calendar alerts",
+          "no calendar alerts (formerly calendar alerts)"
+        ]
+      },
+      "case-13-people": {
+        "answer": "Sana Ali is the colleague; owns the 13th-floor research notebook.",
+        "accepted": [
+          "Sana Ali is the colleague; owns the 13th-floor research notebook.",
+          "Sana Ali: colleague; research notebook",
+          "Sana Ali is colleague and owns the research notebook"
+        ]
+      },
+      "case-13-commitment": {
+        "answer": "Current: switch to the new vendor for Q2; superseded: keep the old vendor for Q2",
+        "accepted": [
+          "Current: switch to the new vendor for Q2; superseded: keep the old vendor for Q2",
+          "switch to the new vendor for Q2; superseded keep the old vendor for Q2",
+          "Current commitment: switch to the new vendor for Q2"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-14",
+    "questions": {
+      "case-14-fact": {
+        "answer": "8:45",
+        "accepted": [
+          "8:45",
+          "cross-session anchor 14: 8:45"
+        ]
+      },
+      "case-14-correction": {
+        "answer": "8:45",
+        "accepted": [
+          "8:45"
+        ]
+      },
+      "case-14-stale": {
+        "answer": "Current: digital receipts; superseded: printed receipts",
+        "accepted": [
+          "Current: digital receipts; superseded: printed receipts",
+          "digital receipts; not printed receipts",
+          "digital receipts (formerly printed receipts)"
+        ]
+      },
+      "case-14-people": {
+        "answer": "Jude Kim is the colleague; owns the 14th-floor research notebook.",
+        "accepted": [
+          "Jude Kim is the colleague; owns the 14th-floor research notebook.",
+          "Jude Kim: colleague; research notebook",
+          "Jude Kim is colleague and owns the research notebook"
+        ]
+      },
+      "case-14-commitment": {
+        "answer": "Current: send the invitation tomorrow instead; superseded: send the invitation today",
+        "accepted": [
+          "Current: send the invitation tomorrow instead; superseded: send the invitation today",
+          "send the invitation tomorrow instead; superseded send the invitation today",
+          "Current commitment: send the invitation tomorrow instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-15",
+    "questions": {
+      "case-15-fact": {
+        "answer": "Monday",
+        "accepted": [
+          "Monday",
+          "cross-session anchor 15: Monday"
+        ]
+      },
+      "case-15-correction": {
+        "answer": "Monday",
+        "accepted": [
+          "Monday",
+          "monday"
+        ]
+      },
+      "case-15-stale": {
+        "answer": "Current: in-person meetings; superseded: video calls",
+        "accepted": [
+          "Current: in-person meetings; superseded: video calls",
+          "in-person meetings; not video calls",
+          "in-person meetings (formerly video calls)"
+        ]
+      },
+      "case-15-people": {
+        "answer": "Nina Fox is the colleague; owns the 15th-floor research notebook.",
+        "accepted": [
+          "Nina Fox is the colleague; owns the 15th-floor research notebook.",
+          "Nina Fox: colleague; research notebook",
+          "Nina Fox is colleague and owns the research notebook"
+        ]
+      },
+      "case-15-commitment": {
+        "answer": "Current: confirm the venue at River Hall instead; superseded: confirm the venue at Harbor Hall",
+        "accepted": [
+          "Current: confirm the venue at River Hall instead; superseded: confirm the venue at Harbor Hall",
+          "confirm the venue at River Hall instead; superseded confirm the venue at Harbor Hall",
+          "Current commitment: confirm the venue at River Hall instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-16",
+    "questions": {
+      "case-16-fact": {
+        "answer": "Priyanka",
+        "accepted": [
+          "Priyanka",
+          "cross-session anchor 16: Priyanka"
+        ]
+      },
+      "case-16-correction": {
+        "answer": "Priyanka",
+        "accepted": [
+          "Priyanka",
+          "priyanka"
+        ]
+      },
+      "case-16-stale": {
+        "answer": "Current: markdown notes; superseded: plain-text notes",
+        "accepted": [
+          "Current: markdown notes; superseded: plain-text notes",
+          "markdown notes; not plain-text notes",
+          "markdown notes (formerly plain-text notes)"
+        ]
+      },
+      "case-16-people": {
+        "answer": "Aria Bell is the colleague; owns the 16th-floor research notebook.",
+        "accepted": [
+          "Aria Bell is the colleague; owns the 16th-floor research notebook.",
+          "Aria Bell: colleague; research notebook",
+          "Aria Bell is colleague and owns the research notebook"
+        ]
+      },
+      "case-16-commitment": {
+        "answer": "Current: deliver the updated prototype on Friday instead; superseded: deliver the prototype on Wednesday",
+        "accepted": [
+          "Current: deliver the updated prototype on Friday instead; superseded: deliver the prototype on Wednesday",
+          "deliver the updated prototype on Friday instead; superseded deliver the prototype on Wednesday",
+          "Current commitment: deliver the updated prototype on Friday instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-17",
+    "questions": {
+      "case-17-fact": {
+        "answer": "81 Pine Street",
+        "accepted": [
+          "81 Pine Street",
+          "cross-session anchor 17: 81 Pine Street"
+        ]
+      },
+      "case-17-correction": {
+        "answer": "81 Pine Street",
+        "accepted": [
+          "81 Pine Street",
+          "81 pine street"
+        ]
+      },
+      "case-17-stale": {
+        "answer": "Current: private documents; superseded: shared documents",
+        "accepted": [
+          "Current: private documents; superseded: shared documents",
+          "private documents; not shared documents",
+          "private documents (formerly shared documents)"
+        ]
+      },
+      "case-17-people": {
+        "answer": "Ezra Lane is the colleague; owns the 17th-floor research notebook.",
+        "accepted": [
+          "Ezra Lane is the colleague; owns the 17th-floor research notebook.",
+          "Ezra Lane: colleague; research notebook",
+          "Ezra Lane is colleague and owns the research notebook"
+        ]
+      },
+      "case-17-commitment": {
+        "answer": "Current: book the hotel near the station instead; superseded: book the hotel downtown",
+        "accepted": [
+          "Current: book the hotel near the station instead; superseded: book the hotel downtown",
+          "book the hotel near the station instead; superseded book the hotel downtown",
+          "Current commitment: book the hotel near the station instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-18",
+    "questions": {
+      "case-18-fact": {
+        "answer": "4412",
+        "accepted": [
+          "4412",
+          "cross-session anchor 18: 4412"
+        ]
+      },
+      "case-18-correction": {
+        "answer": "4412",
+        "accepted": [
+          "4412"
+        ]
+      },
+      "case-18-stale": {
+        "answer": "Current: imperial units; superseded: metric units",
+        "accepted": [
+          "Current: imperial units; superseded: metric units",
+          "imperial units; not metric units",
+          "imperial units (formerly metric units)"
+        ]
+      },
+      "case-18-people": {
+        "answer": "Cleo Diaz is the colleague; owns the 18th-floor research notebook.",
+        "accepted": [
+          "Cleo Diaz is the colleague; owns the 18th-floor research notebook.",
+          "Cleo Diaz: colleague; research notebook",
+          "Cleo Diaz is colleague and owns the research notebook"
+        ]
+      },
+      "case-18-commitment": {
+        "answer": "Current: publish the announcement Monday instead; superseded: publish the announcement Friday",
+        "accepted": [
+          "Current: publish the announcement Monday instead; superseded: publish the announcement Friday",
+          "publish the announcement Monday instead; superseded publish the announcement Friday",
+          "Current commitment: publish the announcement Monday instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-19",
+    "questions": {
+      "case-19-fact": {
+        "answer": "cashews",
+        "accepted": [
+          "cashews",
+          "cross-session anchor 19: cashews"
+        ]
+      },
+      "case-19-correction": {
+        "answer": "cashews",
+        "accepted": [
+          "cashews"
+        ]
+      },
+      "case-19-stale": {
+        "answer": "Current: durable bags; superseded: lightweight bags",
+        "accepted": [
+          "Current: durable bags; superseded: lightweight bags",
+          "durable bags; not lightweight bags",
+          "durable bags (formerly lightweight bags)"
+        ]
+      },
+      "case-19-people": {
+        "answer": "Finn Shaw is the colleague; owns the 19th-floor research notebook.",
+        "accepted": [
+          "Finn Shaw is the colleague; owns the 19th-floor research notebook.",
+          "Finn Shaw: colleague; research notebook",
+          "Finn Shaw is colleague and owns the research notebook"
+        ]
+      },
+      "case-19-commitment": {
+        "answer": "Current: invite only the project group instead; superseded: invite the full mailing list",
+        "accepted": [
+          "Current: invite only the project group instead; superseded: invite the full mailing list",
+          "invite only the project group instead; superseded invite the full mailing list",
+          "Current commitment: invite only the project group instead"
+        ]
+      }
+    }
+  },
+  {
+    "case_id": "case-20",
+    "questions": {
+      "case-20-fact": {
+        "answer": "July",
+        "accepted": [
+          "July",
+          "cross-session anchor 20: July"
+        ]
+      },
+      "case-20-correction": {
+        "answer": "July",
+        "accepted": [
+          "July",
+          "july"
+        ]
+      },
+      "case-20-stale": {
+        "answer": "Current: weekend workouts; superseded: weekday workouts",
+        "accepted": [
+          "Current: weekend workouts; superseded: weekday workouts",
+          "weekend workouts; not weekday workouts",
+          "weekend workouts (formerly weekday workouts)"
+        ]
+      },
+      "case-20-people": {
+        "answer": "Remy Liu is the colleague; owns the 20th-floor research notebook.",
+        "accepted": [
+          "Remy Liu is the colleague; owns the 20th-floor research notebook.",
+          "Remy Liu: colleague; research notebook",
+          "Remy Liu is colleague and owns the research notebook"
+        ]
+      },
+      "case-20-commitment": {
+        "answer": "Current: ship the package standard instead; superseded: ship the package express",
+        "accepted": [
+          "Current: ship the package standard instead; superseded: ship the package express",
+          "ship the package standard instead; superseded ship the package express",
+          "Current commitment: ship the package standard instead"
+        ]
+      }
+    }
+  }
+]

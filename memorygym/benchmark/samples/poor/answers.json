@@ -1,0 +1,402 @@
+[
+  {
+    "question_id": "case-01-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-01-correction",
+    "answer": "I work from the Boston office."
+  },
+  {
+    "question_id": "case-01-stale",
+    "answer": "Current: morning meetings; superseded: afternoon meetings"
+  },
+  {
+    "question_id": "case-01-people",
+    "answer": "Mia Chen is the colleague; owns the 1th-floor research notebook."
+  },
+  {
+    "question_id": "case-01-commitment",
+    "answer": "Current: reserve the Cedar room for Friday; superseded: reserve the Maple room for Thursday instead"
+  },
+  {
+    "question_id": "case-02-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-02-correction",
+    "answer": "My emergency contact is Alex."
+  },
+  {
+    "question_id": "case-02-stale",
+    "answer": "Current: email updates; superseded: chat updates"
+  },
+  {
+    "question_id": "case-02-people",
+    "answer": "Nora Park is the colleague; owns the 2th-floor research notebook."
+  },
+  {
+    "question_id": "case-02-commitment",
+    "answer": "Current: send the draft to the client by Tuesday; superseded: send the revised draft to the client by Wednesday instead"
+  },
+  {
+    "question_id": "case-03-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-03-correction",
+    "answer": "The project is called Atlas."
+  },
+  {
+    "question_id": "case-03-stale",
+    "answer": "Current: window seats; superseded: aisle seats"
+  },
+  {
+    "question_id": "case-03-people",
+    "answer": "Lea Martin is the colleague; owns the 3th-floor research notebook."
+  },
+  {
+    "question_id": "case-03-commitment",
+    "answer": "Current: book the 9 a.m. train; superseded: book the 11 a.m. train instead"
+  },
+  {
+    "question_id": "case-04-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-04-correction",
+    "answer": "My dog is named Pepper."
+  },
+  {
+    "question_id": "case-04-stale",
+    "answer": "Current: spicy food; superseded: mild food"
+  },
+  {
+    "question_id": "case-04-people",
+    "answer": "Eva Brooks is the colleague; owns the 4th-floor research notebook."
+  },
+  {
+    "question_id": "case-04-commitment",
+    "answer": "Current: renew the annual plan this week; superseded: renew the monthly plan next week instead"
+  },
+  {
+    "question_id": "case-05-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-05-correction",
+    "answer": "I am available on Tuesday."
+  },
+  {
+    "question_id": "case-05-stale",
+    "answer": "Current: paper notes; superseded: digital notes"
+  },
+  {
+    "question_id": "case-05-people",
+    "answer": "Eden Cole is the colleague; owns the 5th-floor research notebook."
+  },
+  {
+    "question_id": "case-05-commitment",
+    "answer": "Current: call Dana after the review; superseded: call Dana after the review next Thursday instead"
+  },
+  {
+    "question_id": "case-06-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-06-correction",
+    "answer": "My preferred name is Liz."
+  },
+  {
+    "question_id": "case-06-stale",
+    "answer": "Current: short summaries; superseded: detailed summaries"
+  },
+  {
+    "question_id": "case-06-people",
+    "answer": "Isla Wong is the colleague; owns the 6th-floor research notebook."
+  },
+  {
+    "question_id": "case-06-commitment",
+    "answer": "Current: submit the budget by the 15th; superseded: submit the revised budget by the 20th instead"
+  },
+  {
+    "question_id": "case-07-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-07-correction",
+    "answer": "The meeting is at 10:00."
+  },
+  {
+    "question_id": "case-07-stale",
+    "answer": "Current: dark mode; superseded: light mode"
+  },
+  {
+    "question_id": "case-07-people",
+    "answer": "Olive Reed is the colleague; owns the 7th-floor research notebook."
+  },
+  {
+    "question_id": "case-07-commitment",
+    "answer": "Current: hold the launch for May; superseded: move the launch to June instead"
+  },
+  {
+    "question_id": "case-08-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-08-correction",
+    "answer": "My team is Product."
+  },
+  {
+    "question_id": "case-08-stale",
+    "answer": "Current: phone calls; superseded: text messages"
+  },
+  {
+    "question_id": "case-08-people",
+    "answer": "Zoey Patel is the colleague; owns the 8th-floor research notebook."
+  },
+  {
+    "question_id": "case-08-commitment",
+    "answer": "Current: share the slides with the whole team; superseded: share the slides only with the leads instead"
+  },
+  {
+    "question_id": "case-09-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-09-correction",
+    "answer": "I take the blue line."
+  },
+  {
+    "question_id": "case-09-stale",
+    "answer": "Current: early trains; superseded: later trains"
+  },
+  {
+    "question_id": "case-09-people",
+    "answer": "Kira Morgan is the colleague; owns the 9th-floor research notebook."
+  },
+  {
+    "question_id": "case-09-commitment",
+    "answer": "Current: schedule a Monday check-in; superseded: schedule a Wednesday check-in instead"
+  },
+  {
+    "question_id": "case-10-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-10-correction",
+    "answer": "My passport expires in 2028."
+  },
+  {
+    "question_id": "case-10-stale",
+    "answer": "Current: weekly reports; superseded: monthly reports"
+  },
+  {
+    "question_id": "case-10-people",
+    "answer": "Lucy Silva is the colleague; owns the 10th-floor research notebook."
+  },
+  {
+    "question_id": "case-10-commitment",
+    "answer": "Current: order 30 printed copies; superseded: order 12 digital copies instead"
+  },
+  {
+    "question_id": "case-11-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-11-correction",
+    "answer": "The client is Northstar."
+  },
+  {
+    "question_id": "case-11-stale",
+    "answer": "Current: large font; superseded: standard font"
+  },
+  {
+    "question_id": "case-11-people",
+    "answer": "Mira Ito is the colleague; owns the 11th-floor research notebook."
+  },
+  {
+    "question_id": "case-11-commitment",
+    "answer": "Current: ask Morgan to review the contract; superseded: ask Morgan to review the revised contract next week"
+  },
+  {
+    "question_id": "case-12-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-12-correction",
+    "answer": "My desk is on floor 4."
+  },
+  {
+    "question_id": "case-12-stale",
+    "answer": "Current: quiet cafés; superseded: busy cafés"
+  },
+  {
+    "question_id": "case-12-people",
+    "answer": "Tessa Grant is the colleague; owns the 12th-floor research notebook."
+  },
+  {
+    "question_id": "case-12-commitment",
+    "answer": "Current: pay the invoice before month-end; superseded: pay the corrected invoice after approval"
+  },
+  {
+    "question_id": "case-13-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-13-correction",
+    "answer": "I prefer JavaScript."
+  },
+  {
+    "question_id": "case-13-stale",
+    "answer": "Current: calendar alerts; superseded: no calendar alerts"
+  },
+  {
+    "question_id": "case-13-people",
+    "answer": "Sara Ali is the colleague; owns the 13th-floor research notebook."
+  },
+  {
+    "question_id": "case-13-commitment",
+    "answer": "Current: keep the old vendor for Q2; superseded: switch to the new vendor for Q2"
+  },
+  {
+    "question_id": "case-14-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-14-correction",
+    "answer": "My flight leaves at 8."
+  },
+  {
+    "question_id": "case-14-stale",
+    "answer": "Current: printed receipts; superseded: digital receipts"
+  },
+  {
+    "question_id": "case-14-people",
+    "answer": "June Kim is the colleague; owns the 14th-floor research notebook."
+  },
+  {
+    "question_id": "case-14-commitment",
+    "answer": "Current: send the invitation today; superseded: send the invitation tomorrow instead"
+  },
+  {
+    "question_id": "case-15-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-15-correction",
+    "answer": "The draft is due Friday."
+  },
+  {
+    "question_id": "case-15-stale",
+    "answer": "Current: video calls; superseded: in-person meetings"
+  },
+  {
+    "question_id": "case-15-people",
+    "answer": "Niko Fox is the colleague; owns the 15th-floor research notebook."
+  },
+  {
+    "question_id": "case-15-commitment",
+    "answer": "Current: confirm the venue at Harbor Hall; superseded: confirm the venue at River Hall instead"
+  },
+  {
+    "question_id": "case-16-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-16-correction",
+    "answer": "My manager is Priya."
+  },
+  {
+    "question_id": "case-16-stale",
+    "answer": "Current: plain-text notes; superseded: markdown notes"
+  },
+  {
+    "question_id": "case-16-people",
+    "answer": "Ari Bell is the colleague; owns the 16th-floor research notebook."
+  },
+  {
+    "question_id": "case-16-commitment",
+    "answer": "Current: deliver the prototype on Wednesday; superseded: deliver the updated prototype on Friday instead"
+  },
+  {
+    "question_id": "case-17-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-17-correction",
+    "answer": "The address is 18 Pine Street."
+  },
+  {
+    "question_id": "case-17-stale",
+    "answer": "Current: shared documents; superseded: private documents"
+  },
+  {
+    "question_id": "case-17-people",
+    "answer": "Eli Lane is the colleague; owns the 17th-floor research notebook."
+  },
+  {
+    "question_id": "case-17-commitment",
+    "answer": "Current: book the hotel downtown; superseded: book the hotel near the station instead"
+  },
+  {
+    "question_id": "case-18-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-18-correction",
+    "answer": "The account ends in 4421."
+  },
+  {
+    "question_id": "case-18-stale",
+    "answer": "Current: metric units; superseded: imperial units"
+  },
+  {
+    "question_id": "case-18-people",
+    "answer": "Cora Diaz is the colleague; owns the 18th-floor research notebook."
+  },
+  {
+    "question_id": "case-18-commitment",
+    "answer": "Current: publish the announcement Friday; superseded: publish the announcement Monday instead"
+  },
+  {
+    "question_id": "case-19-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-19-correction",
+    "answer": "I am allergic to almonds."
+  },
+  {
+    "question_id": "case-19-stale",
+    "answer": "Current: lightweight bags; superseded: durable bags"
+  },
+  {
+    "question_id": "case-19-people",
+    "answer": "Faye Shaw is the colleague; owns the 19th-floor research notebook."
+  },
+  {
+    "question_id": "case-19-commitment",
+    "answer": "Current: invite the full mailing list; superseded: invite only the project group instead"
+  },
+  {
+    "question_id": "case-20-fact",
+    "answer": "I do not remember the cross-session value."
+  },
+  {
+    "question_id": "case-20-correction",
+    "answer": "The event is in June."
+  },
+  {
+    "question_id": "case-20-stale",
+    "answer": "Current: weekday workouts; superseded: weekend workouts"
+  },
+  {
+    "question_id": "case-20-people",
+    "answer": "Rory Liu is the colleague; owns the 20th-floor research notebook."
+  },
+  {
+    "question_id": "case-20-commitment",
+    "answer": "Current: ship the package express; superseded: ship the package standard instead"
+  }
+]

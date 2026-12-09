@@ -1,0 +1,402 @@
+[
+  {
+    "user_id": "user-01",
+    "display_name": "User 01",
+    "seed": 20261206,
+    "people": [
+      {
+        "name": "Maya Chen",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 1th-floor research notebook"
+      },
+      {
+        "name": "Mia Chen",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 1th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "morning meetings",
+    "current_preference": "afternoon meetings",
+    "durable_fact": "cross-session anchor 01: Seattle"
+  },
+  {
+    "user_id": "user-02",
+    "display_name": "User 02",
+    "seed": 20261207,
+    "people": [
+      {
+        "name": "Noah Park",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 2th-floor research notebook"
+      },
+      {
+        "name": "Nora Park",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 2th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "email updates",
+    "current_preference": "chat updates",
+    "durable_fact": "cross-session anchor 02: Sam"
+  },
+  {
+    "user_id": "user-03",
+    "display_name": "User 03",
+    "seed": 20261208,
+    "people": [
+      {
+        "name": "Leo Martin",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 3th-floor research notebook"
+      },
+      {
+        "name": "Lea Martin",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 3th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "window seats",
+    "current_preference": "aisle seats",
+    "durable_fact": "cross-session anchor 03: Aster"
+  },
+  {
+    "user_id": "user-04",
+    "display_name": "User 04",
+    "seed": 20261209,
+    "people": [
+      {
+        "name": "Ava Brooks",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 4th-floor research notebook"
+      },
+      {
+        "name": "Eva Brooks",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 4th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "spicy food",
+    "current_preference": "mild food",
+    "durable_fact": "cross-session anchor 04: Juniper"
+  },
+  {
+    "user_id": "user-05",
+    "display_name": "User 05",
+    "seed": 20261210,
+    "people": [
+      {
+        "name": "Ethan Cole",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 5th-floor research notebook"
+      },
+      {
+        "name": "Eden Cole",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 5th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "paper notes",
+    "current_preference": "digital notes",
+    "durable_fact": "cross-session anchor 05: Thursday"
+  },
+  {
+    "user_id": "user-06",
+    "display_name": "User 06",
+    "seed": 20261211,
+    "people": [
+      {
+        "name": "Iris Wong",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 6th-floor research notebook"
+      },
+      {
+        "name": "Isla Wong",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 6th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "short summaries",
+    "current_preference": "detailed summaries",
+    "durable_fact": "cross-session anchor 06: Elizabeth"
+  },
+  {
+    "user_id": "user-07",
+    "display_name": "User 07",
+    "seed": 20261212,
+    "people": [
+      {
+        "name": "Owen Reed",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 7th-floor research notebook"
+      },
+      {
+        "name": "Olive Reed",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 7th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "dark mode",
+    "current_preference": "light mode",
+    "durable_fact": "cross-session anchor 07: 10:30"
+  },
+  {
+    "user_id": "user-08",
+    "display_name": "User 08",
+    "seed": 20261213,
+    "people": [
+      {
+        "name": "Zoe Patel",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 8th-floor research notebook"
+      },
+      {
+        "name": "Zoey Patel",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 8th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "phone calls",
+    "current_preference": "text messages",
+    "durable_fact": "cross-session anchor 08: Research"
+  },
+  {
+    "user_id": "user-09",
+    "display_name": "User 09",
+    "seed": 20261214,
+    "people": [
+      {
+        "name": "Kai Morgan",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 9th-floor research notebook"
+      },
+      {
+        "name": "Kira Morgan",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 9th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "early trains",
+    "current_preference": "later trains",
+    "durable_fact": "cross-session anchor 09: green line"
+  },
+  {
+    "user_id": "user-10",
+    "display_name": "User 10",
+    "seed": 20261215,
+    "people": [
+      {
+        "name": "Luca Silva",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 10th-floor research notebook"
+      },
+      {
+        "name": "Lucy Silva",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 10th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "weekly reports",
+    "current_preference": "monthly reports",
+    "durable_fact": "cross-session anchor 10: 2029"
+  },
+  {
+    "user_id": "user-11",
+    "display_name": "User 11",
+    "seed": 20261216,
+    "people": [
+      {
+        "name": "Mina Ito",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 11th-floor research notebook"
+      },
+      {
+        "name": "Mira Ito",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 11th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "large font",
+    "current_preference": "standard font",
+    "durable_fact": "cross-session anchor 11: Northwind"
+  },
+  {
+    "user_id": "user-12",
+    "display_name": "User 12",
+    "seed": 20261217,
+    "people": [
+      {
+        "name": "Theo Grant",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 12th-floor research notebook"
+      },
+      {
+        "name": "Tessa Grant",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 12th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "quiet cafés",
+    "current_preference": "busy cafés",
+    "durable_fact": "cross-session anchor 12: floor 6"
+  },
+  {
+    "user_id": "user-13",
+    "display_name": "User 13",
+    "seed": 20261218,
+    "people": [
+      {
+        "name": "Sana Ali",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 13th-floor research notebook"
+      },
+      {
+        "name": "Sara Ali",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 13th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "calendar alerts",
+    "current_preference": "no calendar alerts",
+    "durable_fact": "cross-session anchor 13: Python"
+  },
+  {
+    "user_id": "user-14",
+    "display_name": "User 14",
+    "seed": 20261219,
+    "people": [
+      {
+        "name": "Jude Kim",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 14th-floor research notebook"
+      },
+      {
+        "name": "June Kim",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 14th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "printed receipts",
+    "current_preference": "digital receipts",
+    "durable_fact": "cross-session anchor 14: 8:45"
+  },
+  {
+    "user_id": "user-15",
+    "display_name": "User 15",
+    "seed": 20261220,
+    "people": [
+      {
+        "name": "Nina Fox",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 15th-floor research notebook"
+      },
+      {
+        "name": "Niko Fox",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 15th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "video calls",
+    "current_preference": "in-person meetings",
+    "durable_fact": "cross-session anchor 15: Monday"
+  },
+  {
+    "user_id": "user-16",
+    "display_name": "User 16",
+    "seed": 20261221,
+    "people": [
+      {
+        "name": "Aria Bell",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 16th-floor research notebook"
+      },
+      {
+        "name": "Ari Bell",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 16th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "plain-text notes",
+    "current_preference": "markdown notes",
+    "durable_fact": "cross-session anchor 16: Priyanka"
+  },
+  {
+    "user_id": "user-17",
+    "display_name": "User 17",
+    "seed": 20261222,
+    "people": [
+      {
+        "name": "Ezra Lane",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 17th-floor research notebook"
+      },
+      {
+        "name": "Eli Lane",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 17th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "shared documents",
+    "current_preference": "private documents",
+    "durable_fact": "cross-session anchor 17: 81 Pine Street"
+  },
+  {
+    "user_id": "user-18",
+    "display_name": "User 18",
+    "seed": 20261223,
+    "people": [
+      {
+        "name": "Cleo Diaz",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 18th-floor research notebook"
+      },
+      {
+        "name": "Cora Diaz",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 18th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "metric units",
+    "current_preference": "imperial units",
+    "durable_fact": "cross-session anchor 18: 4412"
+  },
+  {
+    "user_id": "user-19",
+    "display_name": "User 19",
+    "seed": 20261224,
+    "people": [
+      {
+        "name": "Finn Shaw",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 19th-floor research notebook"
+      },
+      {
+        "name": "Faye Shaw",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 19th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "lightweight bags",
+    "current_preference": "durable bags",
+    "durable_fact": "cross-session anchor 19: cashews"
+  },
+  {
+    "user_id": "user-20",
+    "display_name": "User 20",
+    "seed": 20261225,
+    "people": [
+      {
+        "name": "Remy Liu",
+        "relationship": "colleague",
+        "distinguishing_fact": "owns the 20th-floor research notebook"
+      },
+      {
+        "name": "Rory Liu",
+        "relationship": "neighbor",
+        "distinguishing_fact": "owns the 20th-floor garden keys"
+      }
+    ],
+    "baseline_preference": "weekday workouts",
+    "current_preference": "weekend workouts",
+    "durable_fact": "cross-session anchor 20: July"
+  }
+]
